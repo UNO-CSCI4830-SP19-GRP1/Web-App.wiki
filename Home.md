@@ -1,1 +1,7 @@
-Welcome to the Web-App wiki!
+This is the wiki for the Attraction Finder application.
+
+## Online Access
+The application can be accessed here: https://uno-csci4830-sp19-grp1-web-app.herokuapp.com/
+
+## System Layout
+The plan of the layout can be found on the [System Layout Plan](https://github.com/UNO-CSCI4830-SP19-GRP1/Web-App/wiki/System-Layout-Plan) page.
