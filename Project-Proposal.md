@@ -12,7 +12,7 @@ community by promoting local attractions and getting the members of the communit
 active.
 
 [Introduction Software Engineering]: https://catalog.unomaha.edu/search/?search=CSCI+4830
-[Spielbound]: http://spielbound.com/
+[Spielbound]: https://spielbound.com/
 [Beercade]: https://beercade.com/
 [UNO Hockey]: https://omavs.com/index.aspx?path=mhockey
 [Creighton Basketball]: https://gocreighton.com/index.aspx?path=mbb
